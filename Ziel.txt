@@ -1,0 +1,1 @@
+Heute baue ich im IDE ein kleines Konsolenprojekt mit Hauptthema "Optionals". Das Ganze soll eine Liste von Daten durchsuchen und ein bestimmtes Element ausgeben!
